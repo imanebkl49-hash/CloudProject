@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Departments - University of Boumerdès</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="departments">
+
+<header class="header">
+  <a class="logo-area" href="index.html">
+    <img src="img/logo.png" alt="University logo">
+    <span><strong>University of Boumerdès</strong><br><small>Information &amp; Announcements</small></span>
+  </a>
+  <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainMenu">☰</button>
+  <nav class="menu-bar" id="mainMenu" aria-label="Main navigation">
+    <a href="index.html" data-nav="home">Home</a>
+    <a href="departments.html" data-nav="departments">Departments</a>
+    <a href="announcements.html" data-nav="announcements">Announcements</a>
+    <a href="login.html" class="login-link">Admin login</a>
+  </nav>
+</header>
+
+
+<section class="department-intro">
+  <div class="container department-intro-inner">
+    <div>
+      <p class="eyebrow">ACADEMIC STRUCTURE</p>
+      <h1>Departments</h1>
+      <p>Explore the university's departments and their areas of study.</p>
+    </div>
+    <div class="department-count"><strong id="departmentCount">—</strong><span>Departments</span></div>
+  </div>
+</section>
+<main class="container department-content">
+  <section class="section department-section">
+    <div class="department-grid" id="departmentList" aria-live="polite">
+      <p class="loading-message">Loading departments...</p>
+    </div>
+  </section>
+</main>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <img class="footer-logo" src="img/logo.png" alt="University logo">
+        <p><strong>University of Boumerdès</strong></p>
+        <p>Official information for students, staff and visitors. Avenue de l'Indépendance, Boumerdès, Algeria.</p>
+        <p>info@univ-boumerdes.dz<br>+213 24 79 12 40</p>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="announcements.html">Announcements</a></li>
+          <li><a href="login.html">Admin Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Departments</h4>
+        <ul>
+          <li><a href="departments.html#biology">Biology</a></li>
+          <li><a href="departments.html#chemistry">Chemistry</a></li>
+          <li><a href="departments.html#computer-science">Computer Science</a></li>
+          <li><a href="departments.html#languages">Languages</a></li>
+          <li><a href="departments.html#mathematics">Mathematics</a></li>
+          <li><a href="departments.html#medicine">Medicine</a></li>
+          <li><a href="departments.html#physics">Physics</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Stay informed</h4>
+        <p>Exam dates, registration periods and campus news are published in the official announcements feed.</p>
+        <a class="btn btn-light" href="announcements.html">Read announcements</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 University of Boumerdès. All rights reserved. | Weekdays, 08:00–16:30</p>
+  </div>
+</footer>
+
+</body>
+</html>
